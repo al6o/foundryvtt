@@ -12,12 +12,12 @@ GitHub counts downloads of release **assets** only (the `<module>.zip` files) �
 | 1.1.0 | 116 | 116 | 2026-07-26 |
 | 1.0.0 | 51 | 51 | 2026-07-24 |
 
-## albo-simple-scene-notes — lifetime total: 370
+## albo-simple-scene-notes — lifetime total: 371
 
 | Version | Live (GitHub) | Total | Asset updated |
 | --- | ---: | ---: | --- |
-| 1.5.2 | 157 | 157 | 2026-11-05 |
+| 1.5.2 | 158 | 158 | 2026-11-05 |
 | 1.5.1 | 208 | 208 | 2026-09-06 |
 | 1.5.0 | 5 | 5 | 2026-07-24 |
 
-**Grand total across all modules: 784**
+**Grand total across all modules: 785**
